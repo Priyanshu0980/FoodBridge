@@ -7,7 +7,7 @@ const Register = () => {
     name: '',
     email: '',
     password: '',
-    role: 'Donor' // Standardized to match the backend capitalized Mongoose enum definition
+    role: 'Donor'
   });
   const [error, setError] = useState('');
   const navigate = useNavigate();

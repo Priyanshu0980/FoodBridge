@@ -19,7 +19,6 @@ const Login = () => {
       localStorage.setItem('role', data.role);
       localStorage.setItem('userId', data.userId);
 
-      // Safe, uniform navigation using conditional checks
       if (data.role === 'Donor' || data.role === 'donor') {
         window.location.href = '/donor';
       } else if (data.role === 'NGO' || data.role === 'ngo') {
